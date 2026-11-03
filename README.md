@@ -22,9 +22,18 @@ A system for reporting complaints about courses at UoP, built to be better than 
 
 ## Meetings
 
-| Meeting | What we did |
-|---------|-------------|
-| [Meeting 1](meetings/meeting-1.md) | Presented our project idea to the class |
-| [Meeting 2](meetings/meeting-2.md) | Interviewed our lecturer about the current complaints system |
-| [Meeting 3](meetings/meeting-3.md) | Worked on our interview questions |
-| [Meeting 4](meetings/meeting-4.md) | Asked the module coordinator interview questions, prepared more questions and wrote down system requirements |
+| Week | Meeting | What we did |
+|------|---------|-------------|
+| 1 | [Meeting 1](meetings/meeting-1.md) | Presented our project idea to the class |
+| 3 | [Meeting 2](meetings/meeting-2.md) | First round of interviews: asked our lecturer about the current complaints system |
+| 3 | [Meeting 3](meetings/meeting-3.md) | Prepared more interview questions and set up the GitHub repo |
+| 4 | [Meeting 4](meetings/meeting-4.md) | Second round of interviews with the module coordinator; prepared more questions |
+| 5 | [Meeting 5](meetings/meeting-5.md) | Turned our interview notes into user requirements and system requirements |
+
+## Requirements work
+
+| Document | What's in it |
+|----------|--------------|
+| [Interview notes](requirements/interview-notes.md) | The questions we asked, the answers we got, and current requirements |
+| [User requirements](requirements/user-requirements.md) | Stakeholders, what each user needs, and constraints |
+| [System requirements](requirements/system-requirements.md) | Functional and non-functional requirements, with valid/invalid scenarios |
