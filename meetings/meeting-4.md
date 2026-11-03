@@ -12,11 +12,3 @@
 ## Key findings
 
 -
-
-## Who did what
-
--
-
-## Actions
-
--

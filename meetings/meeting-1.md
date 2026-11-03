@@ -8,15 +8,6 @@
 
 - Presented our project to the class: what the complaints system is and what it will include.
 
-## Who did what
-
-- **Mushfik:** wrote the Conclusion and Rules sections, improved the slide design (fonts, shapes, layout), and wrote up his strengths and weaknesses.
-- **Others:**
-
 ## Feedback / notes
-
--
-
-## Actions
 
 -
