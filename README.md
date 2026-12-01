@@ -4,10 +4,14 @@ SeTaP (M30819) group project, University of Portsmouth, 2026/27.
 
 ## What we're building
 
-A system for reporting complaints about courses at UoP, built to be better than the current one.
+A system that allows a User(Students/Course Leaders) to submit or view complaint, this means that issues can be brought up to allow for improvements for University of Portsmouth. 
 
 - **Students** can report complaints, keep track of them and check how they were resolved.
 - **Course Leaders** can give input at each stage, write an action plan and delegate tasks from it to other stakeholders.
+
+## Tools We Can Use
+- Flutter
+- Different Members having knowledge in other languages
 
 ## Team
 
