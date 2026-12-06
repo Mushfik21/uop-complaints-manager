@@ -1,7 +1,6 @@
 # Meeting 3: Preparing interview questions (Week 3)
 
-**Date:**  
-**Attendees:**
+
 
 ## What we did
 
