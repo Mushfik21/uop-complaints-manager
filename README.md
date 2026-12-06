@@ -1,6 +1,6 @@
 # UoP Complaints Manager
 
-SeTaP (M30819) group project, University of Portsmouth, 2026/27.
+SeTaP (TEAM 2A) group project, University of Portsmouth, 2026/27.
 
 ## What we're building
 
