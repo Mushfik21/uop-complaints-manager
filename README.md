@@ -9,9 +9,15 @@ A system that allows a User(Students/Course Leaders) to submit or view complaint
 - **Students** can report complaints, keep track of them and check how they were resolved.
 - **Course Leaders** can give input at each stage, write an action plan and delegate tasks from it to other stakeholders.
 
-## Tools We Can Use
+## Tools 
 - Flutter
 - Different Members having knowledge in other languages
+
+| Area | Tool | Why |
+|------|------|-----|
+| Language | Dart | Needed for Flutter, so one language for the whole app |
+| Framework | Flutter | One codebase for web and mobile |
+| Version control | GitHub | Free, the team already knew it |
 
 ## Team
 
