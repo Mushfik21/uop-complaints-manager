@@ -1,7 +1,5 @@
 # Meeting 2: First round of interviews (Week 3)
 
-**Date:**  
-**Attendees:**
 
 ## What we did
 
