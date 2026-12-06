@@ -34,6 +34,8 @@ A system that allows a User(Students/Course Leaders) to submit or view complaint
 | 4 | [Meeting 4](meetings/meeting-4.md) | Second round of interviews with the module coordinator; prepared more questions |
 | 5 | [Meeting 5](meetings/meeting-5.md) | Turned our interview notes into user requirements and system requirements |
 
+We have met up weekly every monday to discuss on what to do and have given eachother tasks.
+
 ## Requirements work
 
 | Document | What's in it |
