@@ -1,7 +1,6 @@
 # Meeting 4: Second round of interviews (Week 4)
 
-**Date:**  
-**Attendees:**
+
 
 ## What we did
 
