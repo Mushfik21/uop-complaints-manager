@@ -1,7 +1,6 @@
 # Meeting 5: User and system requirements (Week 5)
 
-**Date:**  
-**Attendees:**
+
 
 ## What we did
 
